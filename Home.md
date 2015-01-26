@@ -1,3 +1,4 @@
+[Lark.js 入门指南](https://github.com/larkjs/lark/wiki/lark.js-%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
 [Lark 总体设计](https://github.com/larkjs/lark/wiki/Lark-%E6%80%BB%E4%BD%93%E8%AE%BE%E8%AE%A1)
 
