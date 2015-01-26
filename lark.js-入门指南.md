@@ -4,7 +4,7 @@
 
 ## lark.js 是什么
 
-Lark.js 是一个面向大并发大流量互联网服务的工业级 Node.js 框架[[1]](https://github.com/larkjs/lark/wiki/Lark-%E6%80%BB%E4%BD%93%E8%AE%BE%E8%AE%A1)。它是从一个 10亿级以上 pv 的线上node.js服务抽象出来的一个通用框架。
+Lark.js 是一个面向大并发大流量互联网服务的工业级 Node.js 框架\[[1]\](https://github.com/larkjs/lark/wiki/Lark-%E6%80%BB%E4%BD%93%E8%AE%BE%E8%AE%A1)。它是从一个 10亿级以上 pv 的线上node.js服务抽象出来的一个通用框架。
 
 这里需要注意的是，lark.js 并不是为快速开发设计的框架。lark.js 在设计上采用了路由，分层架构等拆分很细的设计，也没有像  django 或 ror 一样自己实现一整套完整系统。这些不是lark.js 的重点关注目标。lark.js 的目标是支撑大流量大并发的业务，性能、多人开发模式、架构和可维护性是关注重点。
 
