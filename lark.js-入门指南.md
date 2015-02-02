@@ -43,9 +43,11 @@ lark 的这个功能是通过 yeoman 实现的。如果您对 yeoman 熟悉，�
 在创建完`myapp`程序后，我们开始编写一个简单的业务。假设我们的任务是用户访问网站首页，页面输出 hello world.可以通过如下步骤完成：
 (1)首先我们创建首页的路由
 
-    lark create route /
+    lark create route index
+或者
+    lark create controller index
 
-通过该命令lark会自动创建路由代码。关于路由和下面涉及到的pageService都和 lark.js 的分层思想有关。这个是大型复杂 web service 开发中最常用到的设计模式。后续文档会详细介绍，这里有个印象就好了。
+通过该命令lark会自动创建controller/index/index.js模块，并且其路由路径为/index。关于路由和下面涉及到的pageService都和 lark.js 的分层思想有关。这个是大型复杂 web service 开发中最常用到的设计模式。后续文档会详细介绍，这里有个印象就好了。
 
 (2)然后我们创建相关的业务逻辑
 
