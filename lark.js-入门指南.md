@@ -61,7 +61,7 @@ lark 的这个功能是通过 yeoman 实现的。如果您对 yeoman 熟悉，�
 
 (3)最后我们把业务逻辑和路由绑定在一起
 
-打开 `controllers/index.js`, 添加如下代码:
+打开 `controllers/index/index.js`, 添加如下代码:
 
     this.body = this.pageServices.index()
 
