@@ -4,7 +4,7 @@ See the main script file of your app. If you saw something like this ,
 
     var app = lark({ directory : 'my_configs' });
 
-Then your config files lies under `app_dir/my_configs`.
+Then your config files are under `app_dir/my_configs`.
 
 _Note that in apps with some versions of lark, `directory` contains `app_dir` as well_
 
