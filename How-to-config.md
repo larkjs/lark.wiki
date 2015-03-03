@@ -28,10 +28,25 @@ Then content of `app.config.whatever` should be
         foo   : "bar"
     }
 
-You can custom your own configs through this method. But remember, config directories are not supported yet.
+You can custom your own configs through this method. Both `.js` and `.json` are supported.
+But remember, config directories are not supported yet.
 
 ## Lark configs
 
 ### env
 
-_to be continued..._
+Under the config directory you may notice that only _env_ is a directory. Usually there are 2 files under _env_, _production.js_ and _development.js_. 
+
+Each of the files defines some configs only for that running environment, with higher priority. For example, you defined `whatever` as above.
+
+You can override the config in _development.js_ like:
+
+    module.exports.whatever = {
+        hello : "vi-ringbells",
+        foo   : "barbar"
+    };
+
+When running under development environment ( use `lark -e development start` ) you'll find now `app.config.whatever.hello` is `vi-ringbells`.
+
+Refer [merge](https://www.npmjs.com/package/merge) for how it works.
+
