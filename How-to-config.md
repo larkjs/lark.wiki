@@ -14,14 +14,14 @@ By default, the directory is `app_dir/config`
 
 Briefly speaking, you'll get `app.config`(global) or `this.config`(in middlewares) when your app runs, and each attribute of `app.config` corresponds to a file in your config directory.
 
-If content of `app_dir/config/whatever` is
+If the content of `app_dir/config/whatever` is
 
     module.exports = {
         hello : "world",
         foo   : "bar",
     };
 
-Then content of `app.config.whatever` should be
+Then the content of `app.config.whatever` should be
 
     {
         hello : "world",
