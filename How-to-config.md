@@ -37,9 +37,9 @@ But remember, config directories are not supported yet.
 
 Under the config directory you may notice that only _env_ is a directory. Usually there are 2 files under _env_, _production.js_ and _development.js_. 
 
-Each of the files defines some configs only for that running environment, with higher priority. For example, you defined `whatever` as above.
+Each of the files defines some configs only for that running environment, with higher priority. 
 
-You can override the config in _development.js_ like:
+For example, you defined `whatever` as above.You can override the config in _development.js_ like:
 
     module.exports.whatever = {
         hello : "vi-ringbells",
