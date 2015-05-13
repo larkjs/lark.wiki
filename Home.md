@@ -1,8 +1,10 @@
 [Lark.js 入门指南](https://github.com/larkjs/lark/wiki/lark.js-%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
-[命令行使用](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
+[常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
 
 [编写MVC分层架构](https://github.com/larkjs/lark-mvc/blob/master/README.md)
+
+[日志系统](https://github.com/larkjs/lark/wiki/%E6%97%A5%E5%BF%97)
 
 [Q & A](https://github.com/larkjs/lark/wiki/Q-&-A)
 
