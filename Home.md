@@ -2,17 +2,17 @@
 
 [常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
 
-[路由处理](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
+[环境配置]
 
-[编写MVC分层架构](https://github.com/larkjs/lark-mvc/blob/master/README.md)
+[路由](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
+
+[用MVC分层架构编写业务逻辑](https://github.com/larkjs/lark-mvc/blob/master/README.md)
 
 [UI,模板和静态文件]
 
 [访问数据服务](https://github.com/larkjs/lark/wiki/%E8%AE%BF%E9%97%AE%E6%95%B0%E6%8D%AE%E6%9C%8D%E5%8A%A1)
 
 [日志系统](https://github.com/larkjs/lark/wiki/%E6%97%A5%E5%BF%97)
-
-[系统配置]
 
 [测试]
 
