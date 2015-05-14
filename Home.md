@@ -2,6 +2,8 @@
 
 [常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
 
+[路由处理](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
+
 [编写MVC分层架构](https://github.com/larkjs/lark-mvc/blob/master/README.md)
 
 [日志系统](https://github.com/larkjs/lark/wiki/%E6%97%A5%E5%BF%97)
