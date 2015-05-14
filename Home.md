@@ -14,7 +14,7 @@
 
 [日志系统](https://github.com/larkjs/lark/wiki/%E6%97%A5%E5%BF%97)
 
-[测试]
+[测试](https://github.com/larkjs/lark/wiki/%E6%B5%8B%E8%AF%95)
 
 [运维]
 
