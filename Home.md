@@ -14,7 +14,7 @@
 
 [测试](https://github.com/larkjs/lark/wiki/%E6%B5%8B%E8%AF%95)
 
-[运维]
+[运维](https://github.com/larkjs/lark/wiki/%E8%BF%90%E7%BB%B4)
 
 [常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
 
