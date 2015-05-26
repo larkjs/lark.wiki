@@ -8,13 +8,16 @@
 你不需要配置一行代码就可以使用以上功能。
 
 ## UI
-    前端UI有很多优良的解决方案，lark.js 推荐在使用 [bootstrap](http://getbootstrap.com/) 或者 [mob](https://github.com/mobframe/mob)  (移动UI框架)
+
+前端UI有很多优良的解决方案，lark.js 推荐在使用 [bootstrap](http://getbootstrap.com/) 或者 [mob](https://github.com/mobframe/mob)  (移动UI框架)
 
 ### css/js压缩
-    lark.js 默认集成了基于grunt的js和css压缩功能。在您使用  `lark create 项目名` 创建项目后，可以在项目路径下的 Gruntfile.js 中找到并修改该功能。
+
+lark.js 默认集成了基于grunt的js和css压缩功能。在您使用  `lark create 项目名` 创建项目后，可以在项目路径下的 Gruntfile.js 中找到并修改该功能。
 
 ### 前端代码检查
-    lark.js 默认集成了基于jshint的前端代码检查功能。在您使用  `lark create 项目名` 创建项目后，可以在项目路径下的 .jshintrc 中找到并修改该功能。
+
+lark.js 默认集成了基于jshint的前端代码检查功能。在您使用  `lark create 项目名` 创建项目后，可以在项目路径下的 .jshintrc 中找到并修改该功能。
 
 ### 热加载 (live reload)
 
