@@ -1,8 +1,6 @@
 [Lark.js 入门指南](https://github.com/larkjs/lark/wiki/lark.js-%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
-[常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
-
-[环境配置]
+[环境配置](https://github.com/larkjs/lark/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 [路由](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
 
@@ -17,6 +15,8 @@
 [测试](https://github.com/larkjs/lark/wiki/%E6%B5%8B%E8%AF%95)
 
 [运维]
+
+[常用命令](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
 
 [Q & A](https://github.com/larkjs/lark/wiki/Q-&-A)
 
