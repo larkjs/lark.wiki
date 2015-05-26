@@ -4,7 +4,7 @@
 
 [路由](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
 
-[用MVC分层架构编写业务逻辑](https://github.com/larkjs/lark-mvc/blob/master/README.md)
+[编写业务逻辑](https://github.com/larkjs/lark/wiki/%E7%BC%96%E5%86%99%E4%B8%9A%E5%8A%A1%E9%80%BB%E8%BE%91)
 
 [UI,模板和静态文件]
 
