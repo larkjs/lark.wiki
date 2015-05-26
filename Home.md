@@ -6,7 +6,7 @@
 
 [编写业务逻辑](https://github.com/larkjs/lark/wiki/%E7%BC%96%E5%86%99%E4%B8%9A%E5%8A%A1%E9%80%BB%E8%BE%91)
 
-[UI,模板和静态文件]
+[UI,模板和静态文件](https://github.com/larkjs/lark/wiki/UI,%E6%A8%A1%E6%9D%BF%E5%92%8C%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6)
 
 [访问数据服务](https://github.com/larkjs/lark/wiki/%E8%AE%BF%E9%97%AE%E6%95%B0%E6%8D%AE%E6%9C%8D%E5%8A%A1)
 
