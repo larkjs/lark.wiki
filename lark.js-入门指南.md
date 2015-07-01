@@ -91,33 +91,16 @@ lark.js 集成了开发模式和线上生产模式。开发模式中除了集成
 
 接下来，会进一步深入的介绍lark.js，相信你很快就能熟知使用lark开发的方式。
 
-## 设置路由
-
-由示例可见，路由是与控制器绑定的。控制器模块文件的路径即为路由的路径，不过index.js的文件名不会参与到此规则中。
-例如：
-
-    models/index.js             ===>  GET /
-    models/demo.js              ===>  GET /demo
-    models/hello/world.js       ===>  GET /hello/world
-    models/demo/index.js        ===>  GET /demo
-
-通过控制controller的路径就可以控制路由的规则，相当的简单。不过上面的例子里，`model/demo.js` 和 `models/demo/index.js`都对应 `GET /demo`，如果两者同时存在会怎么样？你可以自行试试，不过我们不推荐使用这种容易使人感到迷惑的用法。
-
-如果需要设置路由的METHOD，或者进行参数匹配，可以在controller中使用如下的方法(`controller/hello.js`)：
-
-    module.exports = function (router) {
-        router.get('/world',      routerHandler1);    // ===> GET /hello/world
-        router.get('/user/:name', routerHandler2);    // ===> GET /hello/{name}  
-        router.post('/',          routerHandler3);    // ===> POST /hello
-    }
-
-事实上，该代码段中的router为一个[koa-router](https://www.npmjs.com/package/koa-router)的对象，你可以按照其说明来自定你的route规则。
-
-在controller中，如果module.export是一个[Generator Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*)，则认为此函数为一个route的响应函数(_routerHandler_)。它等价于
-
-    router.get('/', routerHandler);
-
-_待续..._
+* [环境配置](https://github.com/larkjs/lark/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+* [路由处理](https://github.com/larkjs/lark/wiki/%E8%B7%AF%E7%94%B1%E5%A4%84%E7%90%86)
+* [编写业务逻辑](https://github.com/larkjs/lark/wiki/%E7%BC%96%E5%86%99%E4%B8%9A%E5%8A%A1%E9%80%BB%E8%BE%91)
+* [UI,模板和静态文件](https://github.com/larkjs/lark/wiki/UI,%E6%A8%A1%E6%9D%BF%E5%92%8C%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6)
+* [访问数据服务](https://github.com/larkjs/lark/wiki/%E8%AE%BF%E9%97%AE%E6%95%B0%E6%8D%AE%E6%9C%8D%E5%8A%A1)
+* [日志](https://github.com/larkjs/lark/wiki/%E6%97%A5%E5%BF%97)
+* [测试](https://github.com/larkjs/lark/wiki/%E6%B5%8B%E8%AF%95)
+* [运维](https://github.com/larkjs/lark/wiki/%E8%BF%90%E7%BB%B4)
+* [命令行使用](https://github.com/larkjs/lark/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%BD%BF%E7%94%A8)
+* [Q & A](https://github.com/larkjs/lark/wiki/Q-&-A)
 
 ### 推荐书籍
 
