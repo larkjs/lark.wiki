@@ -43,10 +43,6 @@ lark 的这个功能是通过 yeoman 实现的。如果您对 yeoman 熟悉，�
 
 (1)首先我们创建首页的路由
 
-    lark create route demo
-
-或者
-
     lark create controller demo
 
 通过该命令lark会自动创建controller/demo/index.js模块，并且其路由路径为/demo。关于路由和下面涉及到的pageService都和 lark.js 的分层思想有关。这个是大型复杂 web service 开发中最常用到的设计模式。后续文档会详细介绍，这里有个印象就好了。
