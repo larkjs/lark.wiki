@@ -22,11 +22,10 @@ Linux 和 Mac OS平台安装:
 
 http://nodejs.org/dist/v0.11.15/node-v0.11.15-linux-x64.tar.gz (linux)
 http://nodejs.org/dist/v0.11.15/node-v0.11.15-darwin-x64.tar.gz (Mac OS X)
-http://nodejs.org/dist/v0.11.15/node.exe (windows)
 
 Windows 平台安装:
 
-(待补充)
+http://nodejs.org/dist/v0.11.15/node.exe (windows)
 
 ## 新建一个lark.js 程序
 
