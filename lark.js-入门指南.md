@@ -40,6 +40,7 @@ lark 的这个功能是通过 yeoman 实现的。如果您对 yeoman 熟悉，�
 ## 编写 demo 的业务逻辑
 
 在创建完`demo`程序后，我们开始编写一个简单的业务。假设我们的任务是用户访问网站首页，页面输出 hello world.可以通过如下步骤完成：
+
 (1)首先我们创建首页的路由
 
     lark create route demo
